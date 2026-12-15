@@ -1,8 +1,13 @@
 {
   "product": "cowork-builder-consultants",
-  "latest": "1.1.1",
+  "latest": "1.2.0",
   "released": "2026-12-15",
   "releases": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-15",
+      "notes": "Setup is smoother and ends by showing what it now does for you, writes a CLAUDE.md at the top of your Cowork folder, puts a confidence rating on every fact, and offers a Quick or Full voice profile."
+    },
     {
       "version": "1.1.1",
       "date": "2026-12-15",
